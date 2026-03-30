@@ -244,7 +244,7 @@ const App: React.FC = () => {
               <Route 
                 path="/" 
                 element={
-                  isAdmin ? <AdminPanel onLogout={handleAdminLogout} /> : <StudentPanel />
+                  isAdmin ? <AdminPanel /> : <StudentPanel />
                 } 
               />
               <Route path="*" element={<Navigate to="/" replace />} />
